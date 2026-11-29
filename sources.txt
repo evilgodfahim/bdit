@@ -1,6 +1,5 @@
 agamirsomoy
 ajkerpatrika
-banglanews24
 banglatribune
 bbc
 bd-pratidin
@@ -12,12 +11,12 @@ dailysangram
 deshrupantor
 dhakamail
 dhakapost
-ittefaq
 jatiyoarthoniti
+kalbela
+kalerkantho
 khaborerkagoj
 mzamin
 prothomalo
-protidinerbangladesh
 protidinersangbad
 rupalibangladesh
 samakal
