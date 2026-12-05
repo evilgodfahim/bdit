@@ -3,6 +3,7 @@ ajkerpatrika
 banglanews24
 banglatribune
 bbc
+bd-pratidin
 bonikbarta
 chaarcha
 dailyamardesh
@@ -18,5 +19,7 @@ kalerkantho
 khaborerkagoj
 mzamin
 prothomalo
+protidinerbangladesh
+protidinersangbad
 rupalibangladesh
 samakal
