@@ -1,6 +1,5 @@
 agamirsomoy
 ajkerpatrika
-banglanews24
 bbc
 bd-pratidin
 bonikbarta
@@ -10,11 +9,10 @@ dailyinqilab
 dailysangram
 dhakapost
 jatiyoarthoniti
-kalbela
 kalerkantho
 khaborerkagoj
 mzamin
 prothomalo
-protidinerbangladesh
 protidinersangbad
+rupalibangladesh
 samakal
