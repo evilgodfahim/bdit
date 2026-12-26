@@ -1,7 +1,5 @@
 agamirsomoy
 ajkerpatrika
-bangladesherkhabor
-banglanews24
 bbc
 bd-pratidin
 bonikbarta
@@ -13,5 +11,6 @@ kalbela
 khaborerkagoj
 mzamin
 prothomalo
+protidinerbangladesh
 protidinersangbad
 rupalibangladesh
