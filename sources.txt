@@ -1,6 +1,8 @@
 agamirsomoy
 ajkerpatrika
+banglanews24
 bbc
+bd-pratidin
 bonikbarta
 chaarcha
 dailyamardesh
@@ -10,3 +12,6 @@ kalbela
 khaborerkagoj
 mzamin
 prothomalo
+protidinerbangladesh
+protidinersangbad
+rupalibangladesh
